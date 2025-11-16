@@ -1,0 +1,27 @@
+# Ignore environment files
+Backend/.env
+Frontend/InvestmentPool_Frontend/.env
+
+
+# Node dependencies
+**/node_modules/
+
+# Build outputs
+**/dist/
+**/build/
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript build info
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
